@@ -2,7 +2,7 @@
 
 <hr>
 
-# 📮 About Me
+# 📑 About Me
 
 I am a Computer Science student at Louisiana State University specializing in Cloud Computing and Infrastructure!
 
